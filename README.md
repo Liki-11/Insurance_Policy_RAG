@@ -1,6 +1,6 @@
 # 🛡️ Insurance Policy 'Fine-Print' Assistant
 
-**[🔴 Live App Demo](Insert your Streamlit Cloud Link here)** | **[💻 GitHub Repository](Insert your GitHub Link here)**
+🔴 Live App Demo (https://insurancepolicyrag-jh9yacdf8bmdwcrbpipxv2.streamlit.app/)
 
 An advanced AI-powered Retrieval-Augmented Generation (RAG) application designed to instantly analyze complex insurance policies, contracts, and legal PDFs. This tool empowers users to uncover hidden clauses, coverages, deductibles, and exclusions using natural language.
 
