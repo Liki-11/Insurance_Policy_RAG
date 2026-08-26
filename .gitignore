@@ -1,0 +1,4 @@
+venv/
+.streamlit/
+*.pdf
+__pycache__/
